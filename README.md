@@ -1,34 +1,45 @@
 # Futursoft
 
-The official Futursoft website: a lightweight, responsive introduction to the company and its digital product work.
+### Software development and digital products
 
-**Website:** [futursoft.github.io](https://futursoft.github.io/)
+Futursoft is a founder-led software and digital product business focused on creating mobile applications, websites, and other digital products.
 
-## About
+This repository contains the source for Futursoft’s official website. The site introduces the business, describes its areas of work, and provides direct contact information.
 
-Futursoft builds apps, websites, and digital products. The site introduces the company, explains its services and working approach, and provides a direct contact path.
+## Company profile
 
-Futursoft is founded by **Purujit Malik**.
-
-- Email: [purujit.fdb@gmail.com](mailto:purujit.fdb@gmail.com)
-- LinkedIn: [Purujit Malik](https://www.linkedin.com/in/purujitmalik/)
-
-## Site files
-
-| File | Purpose |
+| | |
 | --- | --- |
-| `index.html` | Page content, metadata, and navigation |
-| `styles.css` | Responsive layout, visual design, and mobile styles |
-| `script.js` | Mobile navigation and current-year footer |
-| `favicon.svg` | Futursoft browser icon |
+| **Business name** | Futursoft |
+| **Business focus** | Software development and digital products |
+| **Founder and developer** | Purujit Malik |
+| **Website** | [https://futursoft.github.io](https://futursoft.github.io) |
+| **Business contact** | [purujit.fdb@gmail.com](mailto:purujit.fdb@gmail.com) |
+| **LinkedIn** | [Purujit Malik](https://www.linkedin.com/in/purujitmalik/) |
 
-This is a static site built with HTML, CSS, and JavaScript. It has no build step or package dependencies. Open `index.html` in a browser to preview it locally.
+## Areas of work
 
-## Publish with GitHub Pages
+- **Mobile applications** — planning and development of applications for mobile devices.
+- **Websites and web applications** — responsive websites and browser-based digital experiences.
+- **Digital products** — turning product ideas and user needs into practical software experiences.
 
-1. Upload the site files to the root of the `Futursoft/futursoft.github.io` repository on the `main` branch.
-2. In the repository, open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, then select `main` and `/ (root)`.
-4. Save. GitHub Pages will show the deployment status and the site URL in the Pages settings. For this repository, the expected URL is `https://futursoft.github.io/`.
+## Project approach
 
-GitHub Pages updates after changes are committed to the selected branch. Check the Pages deployment status if the latest changes do not appear right away.
+Futursoft’s work begins by understanding the goal and intended users. Product requirements and experience are then shaped, implemented, and refined. The aim is to make digital products clear to use and dependable in everyday use.
+
+## Contact
+
+For business enquiries, product questions, or support, contact Futursoft by email at [purujit.fdb@gmail.com](mailto:purujit.fdb@gmail.com). You can also connect with founder and developer Purujit Malik on [LinkedIn](https://www.linkedin.com/in/purujitmalik/).
+
+## Website source and publishing
+
+The website is a static site made with HTML, CSS, and JavaScript. It has no build step or package dependencies.
+
+| File | Description |
+| --- | --- |
+| `index.html` | Website content and page metadata |
+| `styles.css` | Layout, visual styling, and responsive behavior |
+| `script.js` | Mobile navigation and footer year |
+| `favicon.svg` | Browser icon |
+
+To publish with GitHub Pages, upload these files to the root of the `Futursoft/futursoft.github.io` repository on the `main` branch. In **Settings → Pages**, select **Deploy from a branch**, then choose `main` and `/ (root)`. GitHub Pages will display the deployment status and site URL in those settings.
